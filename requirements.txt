@@ -1,0 +1,24 @@
+# Netflix Recommendation System — Requirements
+# Install with: pip install -r requirements.txt
+
+# Core web framework
+streamlit==1.59.1
+
+# Data processing
+pandas==3.0.3
+numpy==2.3.3
+
+# Machine Learning
+scikit-learn==1.9.0
+
+# Visualizations
+plotly==6.9.0
+
+# API & Networking
+requests==2.32.5
+
+# Export — PDF
+reportlab==4.4.10
+
+# Export — Excel
+openpyxl==3.1.5
