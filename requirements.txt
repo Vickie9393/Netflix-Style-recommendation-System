@@ -22,4 +22,4 @@ reportlab==4.4.10
 
 # Export — Excel
 openpyxl==3.1.5
-starlette<0.36.0
+starlette<1.0.0
